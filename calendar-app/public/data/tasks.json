@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "title": "Reunión de proyecto",
+    "description": "Revisión semanal del avance",
+    "start": "2026-01-29T10:00:00.000Z",
+    "end": "2026-01-29T11:00:00.000Z",
+    "allDay": false,
+    "status": "in-progress",
+    "priority": "high",
+    "color": "#f97316"
+  },
+  {
+    "id": "2",
+    "title": "Entrega reporte",
+    "description": "Enviar reporte mensual al cliente",
+    "start": "2026-02-02T09:00:00.000Z",
+    "end": "2026-02-02T10:00:00.000Z",
+    "allDay": false,
+    "status": "todo",
+    "priority": "medium",
+    "color": "#60a5fa"
+  },
+  {
+    "id": "3",
+    "title": "Tarea larga",
+    "description": "Trabajar en la integración hasta completar",
+    "start": "2026-02-10T00:00:00.000Z",
+    "end": "2026-02-12T23:59:59.000Z",
+    "allDay": true,
+    "status": "todo",
+    "priority": "low",
+    "color": "#bbf7d0"
+  },
+  {
+    "id": "4",
+    "title": "Prueba de UI",
+    "description": "Testear componentes del calendario",
+    "start": "2026-01-31T14:00:00.000Z",
+    "end": "2026-01-31T15:30:00.000Z",
+    "allDay": false,
+    "status": "in-progress",
+    "priority": "medium",
+    "color": "#fda4af"
+  }
+]
