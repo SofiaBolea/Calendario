@@ -1,4 +1,4 @@
-import { Task } from '../models/Task'
+import type { Task } from '../models/Task'
 
 
 export const getTasks = async (): Promise<Task[]> => {
