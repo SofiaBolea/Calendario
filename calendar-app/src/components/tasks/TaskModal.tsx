@@ -1,4 +1,12 @@
-export const TaskModal = ({ open, onClose, children }: any) => {
+import type { ReactNode } from 'react'
+
+interface TaskModalProps {
+  open: boolean
+  onClose: () => void
+  children: ReactNode
+}
+
+export const TaskModal = ({ open, onClose, children }: TaskModalProps) => {
 	if (!open) return null
 
 	return (

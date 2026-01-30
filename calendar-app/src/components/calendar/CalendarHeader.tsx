@@ -1,7 +1,12 @@
 import { format } from 'date-fns'
 
+interface CalendarHeaderProps {
+  currentMonth: Date
+  onNext: () => void
+  onPrev: () => void
+}
 
-export const CalendarHeader = ({ currentMonth, onNext, onPrev }: any) => (
+export const CalendarHeader = ({ currentMonth, onNext, onPrev }: CalendarHeaderProps) => (
 	<div className="calendar-header">
 		<button onClick={onPrev} className="btn">◀</button>
 		<h2 className="calendar-title">
